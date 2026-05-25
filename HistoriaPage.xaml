@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="MauiAppHotel.HistoriaPage"
+    BackgroundColor="#C8E6C9">
+
+    <ScrollView>
+
+        <VerticalStackLayout Padding="25" Spacing="20">
+
+            <!-- Título principal -->
+            <Label
+                Text="Maui Hotel"
+                FontSize="36"
+                FontAttributes="Bold"
+                TextColor="#1B5E20"
+                HorizontalOptions="Center"/>
+
+            <!-- Subtítulo -->
+            <Label
+                Text="Conheça nossa história"
+                FontSize="18"
+                TextColor="#2E7D32"
+                HorizontalOptions="Center"/>
+
+            <!-- Imagem -->
+            <Frame
+                CornerRadius="20"
+                Padding="0"
+                BackgroundColor="White">
+
+                <Image
+                    Source="hotel.png"
+                    HeightRequest="220"
+                    Aspect="AspectFill"/>
+            </Frame>
+
+            <!-- Card da história -->
+            <Frame
+                BackgroundColor="White"
+                CornerRadius="20"
+                Padding="20">
+
+                <VerticalStackLayout Spacing="15">
+
+                    <!-- Título da seção -->
+                    <Label
+                        Text="Nossa História"
+                        FontSize="26"
+                        FontAttributes="Bold"
+                        TextColor="#1B5E20"/>
+
+                    <!-- Texto -->
+                    <Label
+                        Text="O Maui Hotel foi criado com o objetivo de oferecer conforto, tranquilidade e qualidade aos hóspedes. Com um ambiente moderno e aconchegante, o hotel proporciona experiências únicas para famílias, casais e turistas que buscam descanso e lazer."
+                        FontSize="16"
+                        TextColor="Gray"/>
+
+                    <Label
+                        Text="Desde sua inauguração, o Maui Hotel se destaca pelo excelente atendimento, suítes confortáveis e compromisso com a satisfação dos clientes."
+                        FontSize="16"
+                        TextColor="Gray"/>
+
+                    <!-- Desenvolvedor -->
+                    <Label
+                        Text="Desenvolvido por Arthur Silva - 2026"
+                        FontSize="15"
+                        FontAttributes="Bold"
+                        TextColor="#2E7D32"
+                        HorizontalOptions="Center"/>
+
+                </VerticalStackLayout>
+
+            </Frame>
+
+            <!-- Botão voltar -->
+            <Button
+                Text="Voltar"
+                BackgroundColor="#2E7D32"
+                TextColor="White"
+                FontAttributes="Bold"
+                FontSize="18"
+                CornerRadius="15"
+                HeightRequest="55"
+                Clicked="Voltar_Clicked"/>
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>

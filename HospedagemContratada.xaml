@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="MauiAppHotel.Views.HospedagemContratada"
+    BackgroundColor="#E8F5E9">
+
+    <VerticalStackLayout
+        Padding="15"
+        VerticalOptions="CenterAndExpand"
+        Spacing="20">
+
+        <Label
+            Text="Detalhes da Estadia"
+            FontSize="14"
+            HorizontalOptions="Center"/>
+
+        <Label
+            x:Name="lbl_suite"
+            FontSize="40"
+            FontAttributes="Bold"
+            TextColor="#5B3DF5"
+            HorizontalOptions="Center"/>
+
+        <Frame
+            BackgroundColor="Black"
+            CornerRadius="10">
+
+            <HorizontalStackLayout
+                HorizontalOptions="Center"
+                Spacing="20">
+
+                <Label
+                    x:Name="lbl_adultos"
+                    TextColor="White"/>
+
+                <Label
+                    x:Name="lbl_criancas"
+                    TextColor="White"/>
+
+            </HorizontalStackLayout>
+
+        </Frame>
+
+        <Frame
+            BackgroundColor="White"
+            CornerRadius="10">
+
+            <HorizontalStackLayout
+                HorizontalOptions="Center"
+                Spacing="25">
+
+                <Label
+                    x:Name="lbl_checkin"
+                    TextColor="#5B3DF5"/>
+
+                <Label
+                    x:Name="lbl_checkout"
+                    TextColor="#5B3DF5"/>
+
+                <Label
+                    x:Name="lbl_dias"
+                    TextColor="#5B3DF5"/>
+
+            </HorizontalStackLayout>
+
+        </Frame>
+
+        <Frame
+            BackgroundColor="Black"
+            CornerRadius="10">
+
+            <Label
+                x:Name="lbl_total"
+                TextColor="#5B3DF5"
+                HorizontalOptions="Center"/>
+        </Frame>
+
+        <Button
+    Text="Voltar"
+    BackgroundColor="#B39DFF"
+    WidthRequest="100"
+    Clicked="Button_Clicked"/>
+
+    </VerticalStackLayout>
+
+</ContentPage>

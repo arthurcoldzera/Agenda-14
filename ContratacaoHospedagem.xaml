@@ -1,0 +1,81 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             BackgroundColor="#E8F5E9"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.ContratacaoHospedagem">
+
+    <ScrollView>
+
+        <VerticalStackLayout Padding="30" Spacing="15">
+
+            <Label
+                Text="Contratação de Hospedagem"
+                FontSize="28"
+                FontAttributes="Bold"
+                HorizontalOptions="Center"/>
+
+            <Frame
+    BackgroundColor="#C8E6C9"
+    CornerRadius="15"
+    Padding="10">
+
+                <Picker
+        x:Name="pck_quarto"
+        Title="Escolha a suíte"/>
+            </Frame>
+
+            <Label Text="Adultos"/>
+
+            <HorizontalStackLayout Spacing="10">
+
+                <Button
+                    Text="-"
+                    Clicked="DiminuirAdultos_Clicked"/>
+
+                <Label
+                    x:Name="lblAdultos"
+                    Text="1"
+                    VerticalOptions="Center"/>
+
+                <Button
+                    Text="+"
+                    Clicked="AumentarAdultos_Clicked"/>
+
+            </HorizontalStackLayout>
+
+            <Label Text="Crianças"/>
+
+            <HorizontalStackLayout Spacing="10">
+
+                <Button
+                    Text="-"
+                    Clicked="DiminuirCriancas_Clicked"/>
+
+                <Label
+                    x:Name="lblCriancas"
+                    Text="0"
+                    VerticalOptions="Center"/>
+
+                <Button
+                    Text="+"
+                    Clicked="AumentarCriancas_Clicked"/>
+
+            </HorizontalStackLayout>
+
+            <DatePicker x:Name="dt_checkin"/>
+
+            <DatePicker x:Name="dt_checkout"/>
+
+            <Button
+    Text="Avançar"
+    BackgroundColor="#2E7D32"
+    TextColor="White"
+    FontAttributes="Bold"
+    CornerRadius="15"
+    HeightRequest="50"
+    Clicked="Button_Clicked"/>
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>
